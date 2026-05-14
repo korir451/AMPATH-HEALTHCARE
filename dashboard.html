@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patient Dashboard | AMPATH Health</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">AMPATH<span>Health</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#doctors">Doctors</a>
+        <a href="index.html#contact">Contact</a>
+        <button class="btn btn-alt" id="logoutButton">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="dashboard-page">
+    <div class="container">
+      <section class="dashboard-hero">
+        <div>
+          <span class="eyebrow">Patient Dashboard</span>
+          <h1>Welcome back, <span id="dashboardName">Patient</span>.</h1>
+          <p>View upcoming appointments, recent updates, and healthcare resources.</p>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stats-card">
+          <h3>Upcoming Visits</h3>
+          <strong id="appointmentCount">0</strong>
+          <p>Track scheduled appointments and confirmation status.</p>
+        </article>
+        <article class="stats-card">
+          <h3>Medical Records</h3>
+          <strong>Secure</strong>
+          <p>Access your care history, prescriptions, and tests.</p>
+        </article>
+        <article class="stats-card">
+          <h3>Contact Care Team</h3>
+          <strong>Available</strong>
+          <p>Send a message for support or appointment changes.</p>
+        </article>
+      </section>
+
+      <section class="dashboard-actions">
+        <a href="index.html#appointment" class="btn">Book New Appointment</a>
+        <a href="index.html#contact" class="btn btn-alt">Send Message</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand footer-brand">AMPATH<span>Health</span></a>
+        <p>Delivering compassionate healthcare with technology and expertise.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#doctors">Doctors</a>
+        <a href="index.html#blog">News</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 AMPATH Health. All rights reserved.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

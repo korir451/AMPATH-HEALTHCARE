@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register | AMPATH Health</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">AMPATH<span>Health</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-page">
+    <div class="container auth-card">
+      <span class="eyebrow">Create Account</span>
+      <h2>Register with AMPATH Health.</h2>
+      <p>Sign up to manage your appointments, prescriptions, and consultation requests securely.</p>
+      <form class="booking-form" id="registerForm">
+        <div class="form-row">
+          <label for="registerName">Full Name</label>
+          <input type="text" id="registerName" name="name" placeholder="Jane Wanjiru" required />
+        </div>
+        <div class="form-row">
+          <label for="registerEmail">Email</label>
+          <input type="email" id="registerEmail" name="email" placeholder="email@example.com" required />
+        </div>
+        <div class="form-row">
+          <label for="registerPassword">Password</label>
+          <input type="password" id="registerPassword" name="password" placeholder="Enter a secure password" required />
+        </div>
+        <div class="form-row">
+          <label for="registerPhone">Phone Number</label>
+          <input type="text" id="registerPhone" name="phone" placeholder="+254 700 123 456" />
+        </div>
+        <button type="submit" class="btn">Register</button>
+        <p class="form-message" id="registerMessage"></p>
+      </form>
+      <p class="auth-footer">Already a member? <a href="login.html">Login here</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand footer-brand">AMPATH<span>Health</span></a>
+        <p>Delivering compassionate healthcare with technology and expertise.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#doctors">Doctors</a>
+        <a href="index.html#blog">News</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 AMPATH Health. All rights reserved.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
